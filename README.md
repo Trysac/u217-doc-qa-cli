@@ -2,7 +2,6 @@
 
 Answer questions about a folder of Markdown and text files with an injected LLM, lexical retrieval, escaped excerpts and citations whose verbatim quotes are verified.
 
-[![Python versions](https://img.shields.io/pypi/pyversions/trysac-doc-qa-cli)](https://pypi.org/project/trysac-doc-qa-cli/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## Features
