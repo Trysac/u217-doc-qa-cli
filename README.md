@@ -2,7 +2,6 @@
 
 Answer questions about a folder of Markdown and text files with an injected LLM, lexical retrieval, escaped excerpts and citations whose verbatim quotes are verified.
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-doc-qa-cli)](https://pypi.org/project/trysac-doc-qa-cli/)
 [![Python versions](https://img.shields.io/pypi/pyversions/trysac-doc-qa-cli)](https://pypi.org/project/trysac-doc-qa-cli/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -17,8 +16,10 @@ Answer questions about a folder of Markdown and text files with an injected LLM,
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-doc-qa-cli
+pip install "git+https://github.com/Trysac/u217-doc-qa-cli"
 ```
 
 ## Usage
